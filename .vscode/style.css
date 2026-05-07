@@ -1,0 +1,61 @@
+.user-text {
+    display: flex;
+    flex-direction: column; /* Nombre arriba, ubicación abajo */
+}
+
+.username {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.location {
+    font-size: 13px;
+    color: #262626;
+}
+
+/* 4. Imagen */
+.post-image img {
+    width: 100%; /* Se ajusta al ancho del post */
+    height: auto;
+    display: block;
+}
+
+/* 5. Cuerpo y Textos */
+.post-body {
+    padding: 12px 15px;
+}
+
+/* Alineación de Iconos */
+.post-icons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.icons-left i {
+    font-size: 24px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.icon-right i {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Texto de Likes y Descripción */
+.likes-text {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #262626;
+}
+
+/* Negritas personalizadas para los likes */
+.likes-text b {
+    font-weight: 700;
+}
